@@ -1,24 +1,24 @@
 // Question 1: Count how many lowercase vowels occurred in a single entered by the user.
 
-// #include<iostream>
-// #include<string>
-// using namespace std;
+#include<iostream>
+#include<string>
+using namespace std;
 
-// int countVowel(string str){
-//     int count = 0;
-//     for(int i = 0; i < str.length() ; i++){
-//         if(str[i] == 'a' || str[i] == 'e' || str[i] == 'i' || str[i] == 'o' || str[i] == 'u'){
-//             count++;
-//         }
-//     }
-//     return count;
-// }
+int countVowel(string str){
+    int count = 0;
+    for(int i = 0; i < str.length() ; i++){
+        if(str[i] == 'a' || str[i] == 'e' || str[i] == 'i' || str[i] == 'o' || str[i] == 'u'){
+            count++;
+        }
+    }
+    return count;
+}
 
-// int main(){
-//     string str = "apple";
-//     cout<<countVowel(str)<<endl;
-//     return 0;
-// }
+int main(){
+    string str = "apple";
+    cout<<countVowel(str)<<endl;
+    return 0;
+}
 
 
 // Question 2 : you are given two strings s1 and s2 of equal length. A String swap is an
