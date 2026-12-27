@@ -136,41 +136,41 @@ int main(){
 
 // Hybrid Inheritance
 
-#include<iostream>
-using namespace std;
+// #include<iostream>
+// using namespace std;
 
-class Animal{
-public:
-    void eat(){
-        cout<<"Animal is eating"<<endl;
-    }
-};
+// class Animal{
+// public:
+//     void eat(){
+//         cout<<"Animal is eating"<<endl;
+//     }
+// };
 
-class Dog : virtual public Animal{
-public:
-    void bark(){
-        cout<<"Dog is barking"<<endl;
-    }
-};
+// class Dog : virtual public Animal{
+// public:
+//     void bark(){
+//         cout<<"Dog is barking"<<endl;
+//     }
+// };
 
-class Cat : virtual public Animal{
-public:
-    void meow(){
-        cout<<"Cat is meowing"<<endl;
-    }
-};
+// class Cat : virtual public Animal{
+// public:
+//     void meow(){
+//         cout<<"Cat is meowing"<<endl;
+//     }
+// };
 
-class Puppy : public Dog , public Cat{
-public:
-    void play(){
-        cout<<"puppy is playing"<<endl;
-    }
-};
-int main(){
-    Puppy p;
-    p.eat();
-    p.bark();
-    p.meow();
-    p.play();
-    return 0;
-}
+// class Puppy : public Dog , public Cat{
+// public:
+//     void play(){
+//         cout<<"puppy is playing"<<endl;
+//     }
+// };
+// int main(){
+//     Puppy p;
+//     p.eat();
+//     p.bark();
+//     p.meow();
+//     p.play();
+//     return 0;
+// }

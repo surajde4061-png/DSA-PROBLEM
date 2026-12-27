@@ -17,7 +17,6 @@ int main(){
     S1.cgpa = 9.0;
     S1.getPercentage();
     cout<<S1.cgpa<<endl;
-
     return 0;
 
 }
